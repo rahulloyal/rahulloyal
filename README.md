@@ -72,3 +72,12 @@
 ![Itch.io](https://img.shields.io/badge/Itch-%23FF0B34.svg?style=for-the-badge&logo=Itch.io&logoColor=white)
 
 ---
+## 🚀 Featured Projects
+
+* **[greenpulse-ai](https://github.com/rahulloyal/greenpulse-ai)** — Open-source GitHub README studio with token-optimized AI command chat, multi-key Groq failover, and free Vercel deployment.
+* **[Folio Offline PDF Workbench](https://github.com/rahulloyal/Folio-Offline-PDF-Workbench)** — Offline 40-tool PDF workbench, visual Workflow Studio, 3D Book Reader, and offline OCR for Android, Windows & Web.
+* **[QR Studio](https://github.com/rahulloyal/QR-Studio)** — Design-first QR Code Studio by Shruhh.Inc with print-ready poster templates, 3x PNG & vector SVG exports.
+* **[SaaS Motion Video Skill](https://github.com/rahulloyal/saas-motion-video-skill)** — AI Agent Skill to generate 60fps SaaS promo videos and product demos with Remotion.
+* **[Shruhh Music](https://github.com/rahulloyal/Shruhh-Music)** — Ad-free music streaming with smooth offline listening.
+
+---
